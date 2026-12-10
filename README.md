@@ -18,14 +18,12 @@ The aim of this project was to design and build a system to improve cyclist safe
 - The ultrasonic sensor is mounted on a servo motor, where the servo rotates continuously from 0 to 180 degrees to detect obstructions.
 
 ## Hardware
+
 - Board: Arduino Uno
-- 16 x 2 LCD Interface
-- SG90 Servo Motor
-- Sensors: ultrasonic sensor, HC-020K Rotary Encoder, Water Sensor, visible light sensor
-- Buzzer: Active
+- Actuators: SG90 Servo Motor
+- Sensors: ultrasonic sensor, HC-020K Rotary Encoder, Water Sensor, visible light sensor, 2 x SPST Rocker Switch
 - Power: 6 × AA alkaline batteries (9 V pack)
-- Switches: 2 x Rocker Switches
-- G4 LED Replacement Light, 120º, 12VAC/DC, Cool White
+- Display & Indicators - 16 x 2 LCD Interface, Active Buzzer Module, G4 LED Replacement Light, 120º, 12VAC/DC, Cool White
 
 ## Software
 - Arduino C++, Arduino IDE 2.3.4
